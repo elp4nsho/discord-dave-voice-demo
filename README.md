@@ -75,4 +75,3 @@ El plugin `davey` se inyecta automáticamente en la lógica de conexión de `@di
 ---
 ⭐ **Si este repositorio te ayudó a arreglar tu bot, ¡dale una estrella en GitHub!** Ayudará a que otros desarrolladores encuentren la solución a este cambio migratorio de Discord.
 
-Hecho por [Tu Nombre/Usuario] 🥂.
