@@ -1,0 +1,22 @@
+{
+  "name": "discord-dave-voice-demo",
+  "version": "1.0.0",
+  "description": "Discord Bot voice demo with DAVE (E2EE) support",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.20.0",
+    "@snazzah/davey": "^0.1.2",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.5",
+    "libsodium-wrappers": "^0.8.2",
+    "prism-media": "^1.3.5"
+  }
+}
