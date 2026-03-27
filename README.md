@@ -51,6 +51,29 @@ Desde **febrero de 2024**, Discord activó de forma obligatoria el cifrado de ex
 
 ---
 
+## ⚙️ Configuración del Bot (Discord Developer Portal)
+
+Para que el bot funcione correctamente, debes configurar los siguientes **Ámbitos (Scopes)** y **Permisos** en la sección OAuth2 de tu aplicación:
+
+### Ámbitos (Scopes)
+*   `bot`
+*   `applications.commands`
+
+### Permisos del Bot (Permissions)
+Es fundamental marcar estos permisos para que el bot pueda entrar y sonar:
+1.  **Ver canales** (View Channels)
+2.  **Conectar** (Connect)
+3.  **Hablar** (Speak)
+4.  **Enviar mensajes** (Send Messages)
+5.  **Enviar mensajes de voz** (Send Voice Messages)
+6.  **Usar actividad de voz** (Use Voice Activity)
+7.  **Establecer estado de canal de voz** (Set Voice Channel Status)
+
+![Configuración de Permisos](./permissions.png)
+*Foto: Configuración necesaria de ámbitos y permisos.*
+
+---
+
 ## ❓ Solución de Problemas (FAQ)
 
 ### ❌ El bot tira error "The operation was aborted"
